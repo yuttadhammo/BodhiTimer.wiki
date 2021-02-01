@@ -1,5 +1,4 @@
 
-## Privacy policy
 
 **Bodhi Timer does not collect, log or share your personal information.**
 
